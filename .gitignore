@@ -1,0 +1,1 @@
+build/\ncmake-build-*/\n.vscode/\n.idea/\n*.o\n*.obj\n*.exe\n
